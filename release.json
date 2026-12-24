@@ -1,0 +1,5 @@
+{
+  "target_version": "v2.1.0",
+  "waves": [["us-east-2"], ["us-east-1"], ["us-west-2"]],
+  "initial_versions": {"us-east-1": "v2.0.0", "us-east-2": "v2.0.0", "us-west-2": "v2.0.0"}
+}

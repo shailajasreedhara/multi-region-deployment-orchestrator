@@ -1,0 +1,30 @@
+{
+  "waves": [
+    [
+      "us-east-2"
+    ],
+    [
+      "us-east-1"
+    ],
+    [
+      "us-west-2"
+    ]
+  ],
+  "services": {
+    "us-east-2": {
+      "cluster": "qa-apps",
+      "service": "checkout-api",
+      "target_task_definition": "arn:aws:ecs:us-east-2:111111111111:task-definition/checkout-api:8"
+    },
+    "us-east-1": {
+      "cluster": "qa-apps",
+      "service": "checkout-api",
+      "target_task_definition": "arn:aws:ecs:us-east-1:111111111111:task-definition/checkout-api:8"
+    },
+    "us-west-2": {
+      "cluster": "qa-apps",
+      "service": "checkout-api",
+      "target_task_definition": "arn:aws:ecs:us-west-2:111111111111:task-definition/checkout-api:8"
+    }
+  }
+}

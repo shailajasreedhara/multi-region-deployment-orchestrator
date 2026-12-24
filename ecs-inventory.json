@@ -1,0 +1,95 @@
+{
+  "us-east-2": {
+    "service_response": {
+      "failures": [],
+      "services": [
+        {
+          "serviceName": "checkout-api",
+          "status": "ACTIVE",
+          "deploymentController": {
+            "type": "ECS"
+          },
+          "desiredCount": 2,
+          "runningCount": 2,
+          "pendingCount": 0,
+          "taskDefinition": "arn:aws:ecs:us-east-2:111111111111:task-definition/checkout-api:7",
+          "deployments": [
+            {
+              "status": "PRIMARY",
+              "rolloutState": "COMPLETED",
+              "taskDefinition": "arn:aws:ecs:us-east-2:111111111111:task-definition/checkout-api:7"
+            }
+          ]
+        }
+      ]
+    },
+    "task_response": {
+      "taskDefinition": {
+        "taskDefinitionArn": "arn:aws:ecs:us-east-2:111111111111:task-definition/checkout-api:8",
+        "status": "ACTIVE"
+      }
+    }
+  },
+  "us-east-1": {
+    "service_response": {
+      "failures": [],
+      "services": [
+        {
+          "serviceName": "checkout-api",
+          "status": "ACTIVE",
+          "deploymentController": {
+            "type": "ECS"
+          },
+          "desiredCount": 2,
+          "runningCount": 2,
+          "pendingCount": 0,
+          "taskDefinition": "arn:aws:ecs:us-east-1:111111111111:task-definition/checkout-api:7",
+          "deployments": [
+            {
+              "status": "PRIMARY",
+              "rolloutState": "COMPLETED",
+              "taskDefinition": "arn:aws:ecs:us-east-1:111111111111:task-definition/checkout-api:7"
+            }
+          ]
+        }
+      ]
+    },
+    "task_response": {
+      "taskDefinition": {
+        "taskDefinitionArn": "arn:aws:ecs:us-east-1:111111111111:task-definition/checkout-api:8",
+        "status": "ACTIVE"
+      }
+    }
+  },
+  "us-west-2": {
+    "service_response": {
+      "failures": [],
+      "services": [
+        {
+          "serviceName": "checkout-api",
+          "status": "ACTIVE",
+          "deploymentController": {
+            "type": "ECS"
+          },
+          "desiredCount": 2,
+          "runningCount": 2,
+          "pendingCount": 0,
+          "taskDefinition": "arn:aws:ecs:us-west-2:111111111111:task-definition/checkout-api:7",
+          "deployments": [
+            {
+              "status": "PRIMARY",
+              "rolloutState": "COMPLETED",
+              "taskDefinition": "arn:aws:ecs:us-west-2:111111111111:task-definition/checkout-api:7"
+            }
+          ]
+        }
+      ]
+    },
+    "task_response": {
+      "taskDefinition": {
+        "taskDefinitionArn": "arn:aws:ecs:us-west-2:111111111111:task-definition/checkout-api:8",
+        "status": "ACTIVE"
+      }
+    }
+  }
+}
